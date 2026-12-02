@@ -268,6 +268,8 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [iSpeech](https://www.ispeech.org/) - Versatile corporate voice solution with multilingual support
 - [Zenmic.com](https://zenmic.com) - App for generating complete podcast episodes with AI
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Local short-video structure analysis and editable VFML project exports through CLI and MCP.
 ### 🏢 Business & Productivity
 
 - [Anyword](https://anyword.com/) - AI writing assistant generating effective copy for marketing

@@ -294,6 +294,8 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [AI Writing Tutor](https://github.com/awesome-assistants/awesome-assistants) - Writing improvement assistant for style, structure, and clarity enhancement
 - [Spoken English Teacher](https://github.com/awesome-assistants/awesome-assistants) - Conversational English practice with grammar correction and feedback
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys.
 ### 🎨 Creative & Entertainment
 
 - [Song Writer](https://github.com/awesome-assistants/awesome-assistants) - Music composition assistant for lyrics, melodies, and song structure guidance

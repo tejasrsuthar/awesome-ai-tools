@@ -267,6 +267,8 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [Lovo.ai](https://www.lovo.ai/) - Voice generation platform for creative professionals
 - [iSpeech](https://www.ispeech.org/) - Versatile corporate voice solution with multilingual support
 - [Zenmic.com](https://zenmic.com) - App for generating complete podcast episodes with AI
+- [Name in Tune](https://nameintune.com/) - Personalized English song gifts with editable lyrics, paid MP3/WAV downloads, and private gift pages.
+
 
 ### 🏢 Business & Productivity
 

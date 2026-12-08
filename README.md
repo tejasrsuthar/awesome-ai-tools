@@ -268,6 +268,7 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [iSpeech](https://www.ispeech.org/) - Versatile corporate voice solution with multilingual support
 - [Zenmic.com](https://zenmic.com) - App for generating complete podcast episodes with AI
 
+- [AI Short Drama](https://aishortdrama.store/) - Daily curated gallery of AI short dramas from official creators with genre filters and source links
 ### 🏢 Business & Productivity
 
 - [Anyword](https://anyword.com/) - AI writing assistant generating effective copy for marketing

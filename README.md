@@ -176,6 +176,7 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [Weaviate](https://weaviate.io/) - Open-source vector database with built-in ML models
 - [Qdrant](https://qdrant.tech/) - High-performance vector similarity search engine with extended filtering
 - [Dyad](https://www.dyad.sh/) - Lightweight local platform for cloud-independent AI-driven app development
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway in Go (Kratos) and React, with OpenAI- and Anthropic-compatible endpoints, key-pool failover, rate limits, and prepaid usage billing
 
 ### 🔌 Extensions & Plugins
 

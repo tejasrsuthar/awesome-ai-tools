@@ -271,6 +271,7 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 ### 🏢 Business & Productivity
 
 - [Anyword](https://anyword.com/) - AI writing assistant generating effective copy for marketing
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support
 - [Copysmith](https://copysmith.ai/) - AI content creation solution for enterprise and eCommerce
 - [Lavender](https://www.lavender.ai/) - Email assistant helping get more replies in less time
 - [ChatWithCloud](https://chatwithcloud.ai/) - CLI for interacting with AWS Cloud using natural language

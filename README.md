@@ -58,6 +58,8 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [Hugging Face](https://huggingface.co/) - Comprehensive platform for building, sharing, and deploying AI models with ease
 - [Github Models](https://github.blog/news-insights/product-news/introducing-github-models/) - GitHub's platform empowering developers to become AI engineers with integrated model access
 
+- [SealedIn](https://sealedin.ai/) - Privacy-focused AI router without registration, with uncensored models and abliterated routes; prepaid inference and free MCP discovery.
+
 ### 🎨 Image Generation Models
 
 - [Midjourney](https://www.midjourney.com/) - Independent research lab exploring new mediums of thought and expanding imaginative powers

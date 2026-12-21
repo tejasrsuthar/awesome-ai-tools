@@ -294,6 +294,8 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [AI Writing Tutor](https://github.com/awesome-assistants/awesome-assistants) - Writing improvement assistant for style, structure, and clarity enhancement
 - [Spoken English Teacher](https://github.com/awesome-assistants/awesome-assistants) - Conversational English practice with grammar correction and feedback
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - An open-source tutor skill with table-driven permissions and a self-hosted study-path app; new content generation requires API keys.
 ### 🎨 Creative & Entertainment
 
 - [Song Writer](https://github.com/awesome-assistants/awesome-assistants) - Music composition assistant for lyrics, melodies, and song structure guidance

@@ -211,6 +211,7 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [ChatSonic](https://writesonic.com/chat) - AI-powered assistant enabling both text and image creation
 - [Tiledesk](https://tiledesk.com/) - Open-source LLM-enabled no-code chatbot development framework
 - [Hexabot](https://hexabot.ai) - Open-source no-code tool for building multilingual AI chatbots
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat with S1 Mini/S1/S1 Pro/S2/Coder/S3 free models, S4/S4.1 premium, SebImage, and API. No sign-up needed. Tools+reasoning supported, models trained by Seb AI Inc.
 
 ### 🔍 Search & Discovery
 

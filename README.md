@@ -267,6 +267,7 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [Lovo.ai](https://www.lovo.ai/) - Voice generation platform for creative professionals
 - [iSpeech](https://www.ispeech.org/) - Versatile corporate voice solution with multilingual support
 - [Zenmic.com](https://zenmic.com) - App for generating complete podcast episodes with AI
+- [CaptionKit](https://captionkit.org) - AI video and audio transcription plus browser-based subtitle tools for SRT, VTT, SBV, LRC, ASS and TTML files.
 
 ### 🏢 Business & Productivity
 

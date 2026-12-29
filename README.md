@@ -267,6 +267,7 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [Lovo.ai](https://www.lovo.ai/) - Voice generation platform for creative professionals
 - [iSpeech](https://www.ispeech.org/) - Versatile corporate voice solution with multilingual support
 - [Zenmic.com](https://zenmic.com) - App for generating complete podcast episodes with AI
+- [CutVocals.online](https://cutvocals.online) - Free browser vocal remover that separates a song into vocals and instrumental MP3 files locally, with no account required.
 
 ### 🏢 Business & Productivity
 

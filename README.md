@@ -146,6 +146,7 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 ### 🛠️ MLOps & Monitoring
 
 - [Langfuse](https://langfuse.com/) - Open-source LLM engineering platform for collaborative debugging and analysis
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Group measured workflow steps in a manifest and compare repeated n8n runs by mission ID.
 - [Portkey](https://portkey.ai/) - Full-stack LLMOps platform for monitoring and managing LLM applications
 - [Prediction Guard](https://www.predictionguard.com/) - Platform for integrating private, controlled, and compliant LLM functionality
 - [Maxim AI](https://www.getmaxim.ai/) - Generative AI evaluation and observability platform for quality assurance

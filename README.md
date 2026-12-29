@@ -262,6 +262,7 @@ A curated knowledgebase of AI resources including models, tools, frameworks, and
 - [Rephrase AI](https://www.rephrase.ai/) - Technology for hyper-personalized video creation at scale
 - [Clipwing](https://clipwing.pro/) - Tool for cutting long videos into multiple short clips
 - [ShortVideoGen](https://shortgen.video/) - Platform for creating short videos with audio from text
+- [LobbyClip](https://www.lobbyclip.com/) - Two-photo hotel-lobby duo videos with free layout previews and paid MP4 generation.
 - [Recast Studio](https://recast.studio) - AI-powered podcast marketing assistant
 - [Descript Overdub](https://www.descript.com/overdub) - Voice cloning integrated with transcription and editing tools
 - [Lovo.ai](https://www.lovo.ai/) - Voice generation platform for creative professionals
